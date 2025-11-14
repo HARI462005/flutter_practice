@@ -1,0 +1,38 @@
+{
+	"folders": [
+		{
+			"path": "C:/Users/hp105/Music/OneDrive/Desktop/html"
+		},
+		{
+			"name": "check sensor reading show in webserver",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/check sensor reading show in webserver"
+		},
+		{
+			"name": "sensor_data_show_in_webserver",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/sensor_data_show_in_webserver"
+		},
+		{
+			"name": "dht11",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/dht11"
+		},
+		{
+			"name": "WIFI",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/WIFI"
+		},
+		{
+			"name": "Air Quality System",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/Air Quality System"
+		},
+		{
+			"name": "RXTX",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/RXTX"
+		},
+		{
+			"name": "MOTOR DRIVER",
+			"path": "C:/Users/hp105/OneDrive/Documents/PlatformIO/Projects/MOTOR DRIVER"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "html"
+	}
+}
